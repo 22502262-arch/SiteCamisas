@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    height: 100%;
+}
+.cabecalho {
+    height: 130px;
+    width: 1920px;
+    background-color: black;
+}
+.cabecalho img{
+    height: 180px;
+    padding-left:20px;
+    padding-bottom: 50px;
+}
+.cabecalho a{
+    text-decoration: none;
+    color: aliceblue;
+    
+}
+
+.sec01 #im{
+    background-size: cover;
+    height: 833px;
+    background-image: url(Capturar.PNG8.PNG);
+    display: grid;
+    text-align: center;
+    justify-items:center;
+    align-items: center;
+}
+.sec img{
+    object-fit: cover;  
+}
+
+.sec01 h2{
+   color: white;
+   font-size: 40px; 
+    position: relative;
+    top: -30px;;
+    
+   
+}
+
+.cabecalho a:hover{
+    text-decoration:underline;
+    transition: 3.0s ;
+}
+.cabecalho ul{
+    list-style:none;
+    display: flex;
+    gap: 50px;
+    color:white ;
+    position: absolute;
+    top: 55px;
+    right: 120px;
+    font-size: 20px;
+}
+
+
+ img{
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#quadradinho{
+    background-color: aquamarine;
+    height: 70px;
+    width: 400px;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
